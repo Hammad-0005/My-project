@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="/eproject/css/responsive.css">
+    <title>eproject</title>
+</head>
+
+<body>
+    <div class="fixed-bottom bg-secondary text-white fw-bolder text-center fs-4" id="ticker-track">
+        <div id="ticker" class="text-nowrap"></div>
+    </div>
+
+    <header class="fixed-top z-3">
+        <div id="counter" class="gradient-nav fs-4 text-end fw-bolder"><span
+                class="nav-grey text-dark px-3 rounded rounded-pill mx-2"><i class="fa-solid fa-users me-3"></i>Total
+                visitors: <span class="text-primary" id="visitor-counter">0</span></span></div>
+        <nav class="navbar navbar-expand-xxl gradient-nav ">
+            <div class="container-fluid">
+                <a class="navbar-brand text-dark fw-bolder fs-3" href="#">
+                    Mountain Mania<i class="fa-solid fa-person-skiing ms-2 fs-2"></i>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span style="font-size: 24px; line-height: 1;">&#9776</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+                        <li class="nav-item">
+                            <a class="nav-link  text-dark fw-bolder" aria-current="page" href="#home"
+                                id="hover">Home<i class="fa-solid fa-house ms-1"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#about" id="hover">About<i
+                                    class="fa-solid fa-pen ms-1"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#explore" id="hover">Explore<i
+                                    class="fa-brands fa-space-awesome ms-1"></i>
+                            </a>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#styles" id="hover">Styles<i
+                                    class="fa-brands fa-css3-alt ms-1"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#techniques" id="hover">Techniques<i
+                                    class="fa-solid fa-address-book ms-1"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#sheltering" id="hover">Sheltering<i
+                        class="fa-solid fa-person-shelter ms-2"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#records" id="hover">records<i
+                                class="fa-solid fa-file-contract"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#gallery" id="hover">Gallery<i
+                                    class="fa-solid fa-image text-priamry ms-1"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fw-bolder" href="#guidelines" id="hover">Guidelines<i class="fa-solid fa-wrench ms-1"></i></a>
+                        </li>
+
+
+                    </ul>
+
+
+                </div>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+        <section id="home">
+            <div class="position-relative  text-dark">
+                <div id="carouselExampleSlidesOnly" class="carousel slide bg-dark" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="./images/mountain1.png" class="d-block img-fluid w-100 opacity-50" alt="..."
+                                style="height: 120vh;">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="./images/mounatin2.png" class="d-block img-fluid w-100 opacity-50" alt="..."
+                                style="height: 120vh;">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+                            <img src="./images/mountain3.png" class="d-block img-fluid w-100 opacity-50" alt="..."
+                                style="height: 120vh;">
+                        </div>
+                    </div>
+                </div>
+                <div class="container-fluid position-absolute top-55 p-5 text-white">
+                    <div class="col-sm-12 col-md-5 col-lg-5 col-12">
+                        <div class="container-fluid bg-white mb-3" style="height: 1vh;"></div>
+                        <h1 class="fw-bolder h1"><span class="display-1 fw-bolder">BEYOND</span> THE <span
+                                class="display-1 fw-bolder">PEAKS</span></h1>
+                        <p class="fw-bolder">Discover the beauty of majestic mountains, where towering peaks touch the
+                            sky, breathtaking
+                            valleys embrace nature, and flowing rivers create peaceful escapes. Experience adventure,
+                            explore wilderness, and witness nature's timeless wonders.</p>
+                        <div class="mt-lg-3 mt-sm-1 mt-md-1 container">
+                            <a href="#explore" class="btn btn-outline-white m-2 fw-bolder">Explore<i
+                                    class="fa-solid fa-arrow-right ms-1"></i></a>
+                            <a href="#gallery" class="btn btn-outline-white m-2 fw-bolder">Go To Gallery<i
+                                    class="fa-brands fa-envira"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-fluid position-absolute bottom-0 gradient">
+                    <h6 class="text-end text-white">ROAM HIGH AND FREE</h6>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <h1 class="text-center  py-5 display-1 fw-bolder">About us<i class="fa-solid fa-pen text-primary"></i></h1>
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <img src="./images/mountain4.png" alt="" class="img-fluid rounded-circle me-lg-5 me-md-5 me-5">
+                    </div>
+                    <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                        <p>
+                        <h1>Discover the Beauty Beyond the Peaks</h1>
+
+                        Welcome to **Mountain Mania**, where nature meets adventure! Our platform is dedicated to
+                        exploring the breathtaking world of mountains, from towering snowy peaks to peaceful green
+                        valleys.
+
+                        Our mission is to bring you closer to nature by sharing fascinating mountain destinations,
+                        unique landscapes, and interesting facts about the natural world.
+
+                        Whether it's the beauty of mountain ranges, the mystery of volcanic peaks, or the calmness
+                        of flowing rivers, there's always something incredible to discover.
+
+                        **Explore Nature. Discover Wonders. Feel the Adventure.**</p>
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-4 ">
+
+                                    <div class="mt-4">
+                                        <i class="fa-solid fa-mountain-sun text-dark fs-3 mx-2"></i>
+                                    </div>
+                                    <div class="fw-bolder">12,500+</div>
+                                    <span class="fw-bolder icon">Travelers Served</span>
+                                </div>
+                                <div class="col-4 px-3">
+
+                                    <div class="mt-4">
+                                        <i class="fa-solid fa-earth-europe mx-2 fs-3"></i>
+                                    </div>
+                                    <div class="fw-bolder">12,00+</div>
+                                    <span class="fw-bolder icon">Guided Treks Complete</span>
+                                </div>
+                                <div class="col-4 px-3">
+
+                                    <div class="mt-4">
+                                        <i class="fa-etch fa-solid fa-star fs-3 mx-2"></i>
+                                    </div>
+                                    <div class="fw-bolder">4.9/5</div>
+                                    <span class="fw-bolder icon">Average Travelling Rating</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <br>
+            <hr>
+            <div class="container-fluid bg">
+                <h1 class="text-center display-3 fw-bolder pt-4 "><span
+                        class="head-style display-1 fw-bolder">Why</span><span class="subheading"> Mountain Mania<i
+                            class="fa-solid fa-question text-primary"></i></span>
+                </h1>
+                <h2 class="text-center fw-bolder">Because Your Adventure Deserves The Best!</h2>
+                <div class="my-5 container query-image" style="height: 50vh;"></div>
+                <div class="container">
+                    <div class="row py-5 g-5">
+                        <div class=" col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-12">
+                            <center>
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Explore Amazing Peaks</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">Discover Nature's Beauty</h6>
+                                        <p class="card-text">Explore breathtaking mountain destinations, snowy peaks,
+                                            beautiful valleys, and landscapes around the world.</p>
+                                        <i class="fa-brands fa-think-peaks fs-2"></i>
+                                    </div>
+                                </div>
+                            </center>
+                        </div>
+                        <div class=" col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-12">
+                            <center>
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Adventure Awaits</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">Make Every Journey Special
+                                        </h6>
+                                        <p class="card-text">From thrilling mountain hikes to peaceful camping trips,
+                                            discover exciting adventures for every nature lover.</p>
+                                        <i class="fa-solid fa-person-hiking fs-2"></i>
+                                    </div>
+                                </div>
+                            </center>
+                        </div>
+                        <div class=" col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-12">
+                            <center>
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Discover the Unknown</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">Learn Something New</h6>
+                                        <p class="card-text">Discover fascinating facts about mountains, wildlife,
+                                            natural wonders, and the secrets hidden within nature.</p>
+                                        <i class="fa-brands fa-stumbleupon fs-2"></i>
+                                    </div>
+                                </div>
+                            </center>
+                        </div>
+                        <div class=" col-xxl-3 col-xl-12 col-lg-12 col-md-6 col-12">
+                            <center>
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Memories That Last</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">Experience the Extraordinary
+                                        </h6>
+                                        <p class="card-text">Capture unforgettable moments, enjoy peaceful surroundings,
+                                            and create memories that will last a lifetime.</p>
+                                        <i class="fa-solid fa-database fs-2"></i>
+                                    </div>
+                                </div>
+                            </center>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+
+
+        </section>
+        <section id="explore">
+            <h1 class="text-center display-1 fw-bolder  pt-5">History<i
+                    class="fa-solid fa-book-bookmark text-primary"></i></h1>
+            <h2 class="text-center pb-5 fw-bolder fs-2">Where Giants born!</h2>
+            <div class="container pt-5">
+                <div class="row g-5 border shadow ">
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <img src="./images/mountain5.jpg" alt=""
+                            class="img-fluid rounded border border-5 pb-3 pe-3 me-lg-5 me-md-5 me-5 mb-2">
+                    </div>
+                    <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                        <h1>What is Mountaineering?</h1>
+                        <p class="lh-lg py-4">Mountaineering is the sport and practice of travelling through mountainous
+                            terrain. It can
+                            involve hiking, scrambling, rock climbing, snow and ice travel, route-finding and living
+                            outdoors in challenging conditions.
+
+                            It is more than reaching a summit. Good mountaineers prepare carefully, make thoughtful
+                            decisions, work as a team and understand when turning back is the right choice.</p>
+                        <a href="#history" class="btn underline  text-black fw-bolder pb-3 fs-5 ">Discover
+                            it's History<i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="history" class="bg">
+            <div class="container ">
+                <h1 class="text-center mt-5 display-2 fw-bolder pt-5">From Exploration To Adventure<i
+                        class="fa-regular fa-compass text-primary"></i></h1>
+                <h3 class="text-secondary text-center fs-4 py-1">People have travelled through mountains for thousands
+                    of years. Modern
+                    mountaineering grew through
+                    exploration, improved equipment and the development of climbing techniques.
+
+                </h3>
+
+
+                <div class="container py-5">
+                    <div class="row g-5 mb-5 shadow">
+                        <div class=" col-md-12 col-sm-12 col-xl-4">
+
+                            <div class="card rounded rounded-5 shadow p-2 transform">
+                                <img src="./images/history1.png" class="card-img-top rounded" alt="...">
+                                <div class="card-body">
+                                    <h6 class="  btn rounded-pill subtitlebtn mb-4">Early Exploration</h6>
+                                    <h5 class="card-title">Mountains as pathways</h5>
+                                    <p class="card-text">For generations, mountain communities used high passes for
+                                        travel, grazing and cultural connection.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+
+                            <div class="card rounded rounded-5 shadow p-2 transform">
+                                <img src="./images/history3.png" class="card-img-top rounded" alt="...">
+                                <div class="card-body">
+                                    <h6 class=" btn rounded-pill subtitlebtn mb-4">18th-19th century</h6>
+                                    <h5 class="card-title">Climbing becomes a pursuit</h5>
+                                    <p class="card-text">Organised expeditions and mountaineering clubs helped
+                                        establish climbing as a recognised activity.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+
+                            <div class="card rounded rounded-5 shadow p-2 transform">
+
+                                <img src="./images/history2.png" class="card-img-top rounded" alt="...">
+                                <div class="card-body">
+                                    <h6 class=" btn rounded-pill subtitlebtn mb-4">Today</h6>
+                                    <h5 class="card-title">A global community</h5>
+                                    <p class="card-text">Modern climbers combine experience, training, forecasting
+                                        and better safety systems to explore responsibly.</p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="styles" class="bg-secondary">
+            <div class="container pt-5">
+                <h1 class="text-center text-white display-2 fw-bolder pt-5">Styles
+                    of Mountaineering<i class="fa-solid fa-person "></i></h1>
+                <h3 class="text-white text-center fs-4 py-1">Different environments call for different skills,
+                    equipment and
+                    levels of preparation. Learn with qualified instructors before attempting technical
+                    routes.</h3>
+                <div class="container py-3">
+                    <div class="row g-5 py-5">
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-2 transform h-100">
+                                <img src="./images/stylecard-1.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Rock</h5>
+                                    <h2 class="fw-bolder">Rock climbing</h2>
+                                    <p class="card-text">Climbing natural rock faces using movement, protection
+                                        systems and careful route planning.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-2 transform h-100">
+                                <img src="./images/stylecard-2.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Snow</h5>
+                                    <h2 class="fw-bolder">Alpine Mountain</h2>
+                                    <p class="card-text">Combines rock, snow and ice travel, often in remote
+                                        environments with changing weather.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-2 transform h-100">
+                                <img src="./images/stylecard-3.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Walking</h5>
+                                    <h2 class="fw-bolder">Trekking</h2>
+                                    <p class="card-text">Multi-hour or multi-day journeys on mountain trails,
+                                        usually without technical climbing.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-2 transform h-100">
+                                <img src="./images/stylecard-4.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Camping</h5>
+                                    <h2 class="fw-bolder">Camping</h2>
+                                    <p class="card-text">Enjoy peaceful nights under the stars, surrounded by
+                                        nature, fresh air and beautiful mountain views.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-2 transform h-100">
+                                <img src="./images/stylecard-5.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Rafting</h5>
+                                    <h2 class="fw-bolder">Rafting</h2>
+                                    <p class="card-text">Experience exciting river rapids and thrilling water
+                                        adventures through stunning mountain landscapes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100">
+                                <img src="./images/stylecard-6.jpeg" class="card-img-top" alt="..."
+                                    style="height: 27vh;">
+                                <div class="card-body">
+                                    <h5 class=" btn rounded-pill subtitlebtn">Mountaineering</h5>
+                                    <h2 class="fw-bolder">Mountain-eering</h2>
+                                    <p class="card-text">Climb challenging mountain peaks through icy slopes, rocky
+                                        paths and breathtaking alpine scenery.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="techniques">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <h1 class="fw-bolder text-center display-3 mt-5 pt-5">Safety & Skills<i
+                                class="fa-solid fa-user-shield text-primary ms-2"></i></h1>
+                        <h2 class="text-center fw-bolder fs-3">Core Techniques & Skills</h2>
+                        <p class="text-center text-secondary">Strong foundations make mountain journeys safer and
+                            more enjoyable. Build skills gradually with trained guides and supervised practice.</p>
+                        <div class="my-5">
+                            <ul>
+                                <li>
+                                    <h2 class="fw-bolder">Route planning & navigation</h2>
+                                    <p class="text-secondary">Read maps, understand terrain and keep a realistic
+                                        alternative plan.</p>
+                                </li>
+                                <li>
+                                    <h2 class="fw-bolder">Movement & balance</h2>
+                                    <p class="text-secondary">Develop efficient footwork, pacing and awareness of the
+                                        terrain.</p>
+                                </li>
+                                <li>
+                                    <h2 class="fw-bolder">Rope and equipment awareness</h2>
+                                    <p class="text-secondary">Learn equipment checks and rope-system fundamentals from
+                                        qualified instructors.</p>
+                                </li>
+                                <li>
+                                    <h2 class="fw-bolder">Weather & team decisions</h2>
+                                    <p class="text-secondary">Monitor forecasts, communicate clearly and agree on
+                                        turn-around criteria.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+
+                        <img src="./images/skill.jpeg" alt="" class="img-fluid position-relative h-100 w-100">
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sheltering" class="bg">
+            <div class="container">
+                <h1 class="text-center display-2 fw-bolder pt-5 ">Shelter & Hazards<i
+                        class="fa-solid fa-person-shelter text-primary ms-2"></i></h1>
+                <h3 class="text-secondary fs-4 text-center">Mountain conditions can change quickly. Preparation, local
+                    knowledge and conservative decisions matter more than summit ambitions.</h3>
+                <div class="container py-5">
+                    <div class="row g-5">
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-igloo"></i></h1>
+                                    <h2 class="fw-bolder py-3">Sheltering</h2>
+                                    <p class="card-text">Choose an established, permitted campsite away from exposed
+                                        ridges, unstable slopes, water channels and avalanche paths. Follow local
+                                        guidance.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-cloud"></i></h1>
+                                    <h2 class="fw-bolder py-3">Weather</h2>
+                                    <p class="card-text">Check reliable forecasts before and during a trip. Wind,
+                                        storms, cold and poor visibility can make routes unsafe.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-dumbbell"></i></h1>
+                                    <h2 class="fw-bolder py-3">Terrain hazards</h2>
+                                    <p class="card-text">Loose rock, steep ground, falling ice and changing snow
+                                        conditions require training and expert assessment.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-compass"></i></h1>
+                                    <h2 class="fw-bolder py-3">Navigation</h2>
+                                    <p class="card-text">Carry suitable navigation tools, know how to use them and avoid
+                                        relying on a phone signal in remote areas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-people-carry-box"></i></h1>
+                                    <h2 class="fw-bolder py-3">Team Work</h2>
+                                    <p class="card-text">Share plans, check on one another and make decisions together.
+                                        Never pressure anyone to continue.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary"><i class="fa-solid fa-kit-medical"></i></h1>
+                                    <h2 class="fw-bolder py-3">Emergency plan</h2>
+                                    <p class="card-text">Know local emergency contacts, carry an appropriate first-aid
+                                        kit and tell someone your route and return time.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="records">
+            <div class="py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <h1 class="text-center fw-bolder display-3">Records & Remarkable Firsts<i
+                                class="fa-solid fa-file-contract text-primary"></i></h1>
+                        <p class="text-center text-secondary">Mountaineering history includes extraordinary
+                            achievements, but records never replace preparation or sound judgement.</p>
+                        <div class="my-5">
+                            <ul>
+                                <li>
+
+                                    <p class="text-secondary">Mount Everest is Earth's highest mountain above sea level,
+                                        at about 8,849 metres.</p>
+                                </li>
+                                <li>
+
+                                    <p class="text-secondary">Sir Edmund Hillary and Tenzing Norgay reached Everest's
+                                        summit in 1953.</p>
+                                </li>
+                                <li>
+
+                                    <p class="text-secondary">Reinhold Messner and Peter Habeler made the first
+                                        confirmed ascent of Everest without supplemental oxygen in 1978.</p>
+                                </li>
+                                <li>
+
+                                    <p class="text-secondary">The Seven Summits challenge involves climbing the highest
+                                        mountain on each continent; lists vary by definition.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <img src="/eproject/images/records.1.jpeg" alt=""
+                            class="img-fluid position-relative h-100 w-100">
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        <section id="clubs" class="bg-secondary">
+            <div class="container-fluid">
+                <div class="container pt-5">
+                    <h1 class="text-center text-white display-2 fw-bolder pt-5">Clubs &
+                        Mountain regions<i class="fa-solid fa-earth-oceania"></i></h1>
+                    <h3 class="text-white text-center fs-4 py-1">Connect with established organizations for training,
+                        local knowledge, responsible access and guided opportunities. Verify current activities and
+                        membership details directly.</h3>
+                    <div class="container">
+                        <div class="row py-5 g-5">
+                            <div class=" col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-12">
+
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Pakistan · National organization</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">Alpine Club of Pakistan</h6>
+                                        <p class="card-text">National mountaineering organization associated with
+                                            climbing, training and expedition activity in Pakistan.</p>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class=" col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-12">
+
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">International · Federation</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">UIAA</h6>
+                                        <p class="card-text">International Climbing and Mountaineering Federation
+                                            supporting safety, sustainability and mountain sports worldwide.</p>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class=" col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-12">
+
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">United Kingdom · Club</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">The Alpine Club</h6>
+                                        <p class="card-text">A historic mountaineering club with a focus on climbing,
+                                            exploration, knowledge and community.</p>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class=" col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-12">
+
+                                <div class="card shadow mb-4 h-100 transform rounded rounded-3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">United States · Organization</h5>
+                                        <h6 class="card-subtitle mb-2 text-body-secondary">American Alpine Club</h6>
+                                        <p class="card-text">Supports climbers through education, publications, grants,
+                                            community and safety resources.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="py-4" style="height: 50vh;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d825636.7753932577!2d74.36674969586174!3d36.06560006732186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sGilgit-Baltistan%20MOUNTAIN!5e0!3m2!1sen!2s!4v1795203204730!5m2!1sen!2s"
+                            width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin" class="h-100 w-100"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="story">
+
+            <div class="container pt-5">
+                <h1 class="text-center display-1 fw-bolder py-4">Stories From The Mountains<i
+                        class="fa-solid fa-receipt text-primary"></i></h1>
+                <div class="row g-5 border shadow mt-1">
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <img src="./images/mountain6.jpeg" alt=""
+                            class="img-fluid rounded border border-5 pb-3 pe-3 me-lg-5 me-md-5 me-5 mb-2">
+                    </div>
+                    <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                        <h2>“The strongest summit story is not only about reaching the top. It is about the preparation,
+                            teamwork and choices made along the way.”</h2>
+                        <p class="py-2">Use this space to feature verified local expedition reports, organised camp
+                            achievements, interviews and community success stories. Always credit the people and
+                            organisations involved.</p>
+                        <a href="#history" class="btn underline text-black fw-bolder pb-3 fs-5 ">Explore Stories<i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="gallery" class="py-5">
+            <h1 class="text-center text-dark display-2 fw-bolder py-5">Mountain Pics<i
+                    class="fa-solid fa-photo-film ms-3 text-primary"></i></h1>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-sm-4 col-md-4 p-0">
+                        <img src="./images/gallery-1.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-5.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-7.jpg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                    </div>
+                    <div class="col-lg-4 col-sm-4 col-md-4 p-0">
+                        <img src="./images/gallery-2.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-4.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-8.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                    </div>
+                    <div class="col-lg-4 col-sm-4 col-md-4 p-0">
+                        <img src="./images/gallery-3.jpeg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-6.jpg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                        <img src="./images/gallery-9.jpg" alt="" class="img-fluid w-100 rounded rounded-5 border"
+                            style="height: 25vh;">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="updates">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <h1 class="text-center fw-bolder display-3">Latest Developments<i
+                                class="fa-brands fa-gitter"></i></h1>
+                        <p class="text-center text-secondary py-5">Mountaineering continues to evolve through better
+                            forecasting, equipment design, rescue coordination and environmental research.
+
+                            Useful topics to follow include glacier change, mountain waste management, safer expedition
+                            practices, weather forecasting and sustainable tourism.</p>
+
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <img src="./images/development.jpeg" alt=""
+                            class="img-fluid position-relative border border-3 rounded-3 pb-5 pe-5">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="guidelines">
+            <div class="container">
+                <h1 class="text-center display-2 fw-bolder pt-5 ">General Mountain Guidelines<i
+                        class="fa-brands fa-readme ms-3 text-primary"></i></h1>
+                <h3 class="text-secondary fs-4 text-center">Use these principles as a starting point—not a substitute
+                    for qualified instruction, local regulations or route-specific advice.</h3>
+                <div class="container py-5">
+                    <div class="row g-5">
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary">01</h1>
+                                    <h2 class="fw-bolder py-3">Train Gradually</h2>
+                                    <p class="card-text">Build fitness and outdoor skills over time. Choose routes that
+                                        match your experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-md-6 col-sm-12">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary">02</h1>
+                                    <h2 class="fw-bolder py-3">Plan and communicate</h2>
+                                    <p class="card-text">Research access, permits, weather, route conditions and
+                                        emergency arrangements.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary">03</h1>
+                                    <h2 class="fw-bolder py-3">Use suitable equipment</h2>
+                                    <p class="card-text">Get expert advice on clothing, footwear, navigation and
+                                        technical equipment.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary">04</h1>
+                                    <h2 class="fw-bolder py-3">Respect the environment</h2>
+                                    <p class="card-text">Pack out waste, stay on durable routes and respect wildlife and
+                                        local communities.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+
+                                <div class="card-body">
+                                    <h1 class="text-secondary">05</h1>
+                                    <h2 class="fw-bolder py-3">Know when to turn back</h2>
+                                    <p class="card-text">Conditions and people matter more than a summit objective. Be
+                                        willing to change plans.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 col-xl-4">
+                            <div class="card p-3 transform h-100 shadow">
+                                <div class="card-body">
+                                    <h1 class="text-secondary">06</h1>
+                                    <h2 class="fw-bolder py-3">Learn from professionals</h2>
+                                    <p class="card-text">Take courses and practise technical skills under qualified
+                                        supervision.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="gradient-nav text-dark p-2">
+        <div class="container pe-3 py-5">
+
+            <!-- Main Footer -->
+            <div class="row footer-main">
+
+                <!-- Logo and Description -->
+                <div class="col-12 col-md-6 col-lg-6">
+                    <div class="footer-brand">
+
+                        <div class="logo-icon">
+                            <span class="fs-1"><i class="fa-solid fa-volcano"></i></span>
+                        </div>
+
+                        <h1 class="fw-bolder">Mountain Maina</h1>
+
+                        <p class="fw-bolder">
+                            A learning hub for curious explorers. Discover
+                            mountaineering, prepare responsibly and protect
+                            the places that inspire us.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Explore Links -->
+                <div class=" col-md-3 col-lg-3 col-sm-12">
+                    <h3 class="fs-1 fw-bolder">Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a class="nav-link text-dark fw-bolder" href="#history">History</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#styles">Types &amp; styles</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#techniques">Techniques</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#records">Records</a></li>
+                    </ul>
+                </div>
+
+                <!-- Learn More Links -->
+                <div class=" col-md-3 col-lg-3 col-sm-12">
+                    <h3 class="fs-1 fw-bolder">Learn more</h3>
+
+                    <ul class="footer-links">
+                        <li><a class="nav-link text-dark fw-bolder" href="#clubs">Clubs &amp; organisations</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#gallery">Gallery</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#updates">Latest developments</a></li>
+                        <li><a class="nav-link text-dark fw-bolder" href="#guidelines">Guidelines</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer-bottom">
+
+                <p class="fw-bolder">
+                    © 2026 SUMMIT Mountaineering.
+                    Educational demonstration website.
+                    Built for exploration · Designed to adapt
+                </p>
+
+            
+
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- js sections -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>

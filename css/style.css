@@ -1,0 +1,174 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Bitter:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Bitter:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Headline:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Bitter:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Headline:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Bitter:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Maven+Pro:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Headline:wght@200..700&display=swap');
+:root{
+    --heading:Playfair Display;
+    --text:Bitter;
+    --write:Allura;
+    --mix: linear-gradient(grey,black);
+    --nav:linear-gradient(to right,#939A9F,rgba(255, 255, 255, 0.852));
+    --subheading: Montserrat;
+}
+.is-visible{
+    opacity: 1 !important;
+    animation: 1s body-animate !important;
+}
+@keyframes body-animate {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.active{
+    color: #0d6efd !important;
+}
+.bg{
+    background-color: #E9EEE8;
+}
+.bg-top{
+    background-color: whitesmoke;
+}
+.subtitlebtn{
+    background-color: #E9EEE8;
+}
+#hover{
+    transition: .2s ease-in-out;
+}
+#hover:hover{
+    color: #4F46E5 !important;
+    
+} 
+
+
+.hero{
+    background: url("/eproject/images/mountain.png") no-repeat center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+h1{
+    /* font-size: 100%; */
+    font-family: var(--heading);
+}
+h2{
+    /* font-size: 100%; */
+    font-family: var(--heading);
+}
+p{
+
+    font-family: var(--text);
+}
+button{
+    font-weight: bolder !important;
+}
+.btn-outline-white{
+    background-color: white;
+}
+.btn-outline-white:hover{
+    background-color: #0d6efd;
+    color: white;
+}
+a.navbar-brand{
+    font-family: var(--write);
+}
+
+.top-55{
+    top: 40vh;
+}
+
+.gradient{
+    background: var(--mix);
+}
+.gradient-nav{
+    background: var(--nav);
+}
+.gradient-color{
+    background: white;
+}
+html,body{
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 10vh;
+}
+
+
+.query-image{
+    background: url("/eproject/images/query.jpg") no-repeat center/cover;
+}
+.head-style{
+    font-family: var(--text);
+}
+.underline{
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #0d6dfdb2;
+    text-decoration-thickness: 4px;
+}
+.subheading{
+    font-family: var(--subheading);
+}
+
+
+.scale{
+    transition: .6s ease-in-out;
+}
+.scale:hover{
+    transform: scale(1.1,1.1);
+}
+
+.transform{
+    transition: .6s ease-in-out;
+}
+.transform:hover{
+    transform: translate(0,-20px);
+}
+.side-image{
+    background: url("/eproject/images/skill.jpeg") no-repeat center/cover !important;
+}
+
+.theme{
+    background-color: black !important;
+    color: grey !important;
+}
+
+#counter{
+    font-family: var(--heading);
+}
+
+.nav-grey{
+    background-color: #C8CBCE;
+}
+
+section#gallery img{
+    transition: .3s;
+}
+section#gallery img:hover{
+    filter: brightness(.75);
+}
+
+#ticker{
+    animation: 25s scroll-self linear infinite;
+}
+#ticker:hover,#ticker-track:hover{
+    animation-play-state: paused;
+}
+
+@keyframes scroll-self {
+    
+    to{
+        opacity: 1;
+        transform: translatex(-100%);
+    }
+}
+footer a:hover{
+    color: #0d6efd !important;
+}
