@@ -104,7 +104,7 @@ const sections = document.querySelectorAll('section');
 
     function aosinit(){
       AOS.init({
-        duration:2200,
+        duration:1000,
         once:false,
         offset:0,
         delay:0
