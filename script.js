@@ -106,7 +106,8 @@ const sections = document.querySelectorAll('section');
       AOS.init({
         duration:2200,
         once:false,
-        offset:0
+        offset:0,
+        disable: window.innerWidth < 768
       })
     }
     window.addEventListener('load',aosinit)
