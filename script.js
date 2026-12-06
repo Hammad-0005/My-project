@@ -33,10 +33,10 @@ function updateclock() {
         weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
     });
     let time = now.toLocaleTimeString();
-    ticker.textContent = `  ✦  Respect the mountain  ✦  Leave no trace  ✦  `
+    ticker.textContent = `✦  `
         + `Mountain Mania  ✦  ${date}  ✦  ${time}  ✦  `
         + (window.currentLocation || 'Location unavailable')
-        + `  ✦  Respect the mountain  ✦  Leave no trace  ✦  `;
+        + `  ✦ `;
 
 }
 updateclock();
@@ -101,3 +101,12 @@ const sections = document.querySelectorAll('section');
       revealObserver.observe(section);
       navObserver.observe(section);
     });
+
+    function aosinit(){
+      AOS.init({
+        duration:2200,
+        once:false,
+        offset:0
+      })
+    }
+    window.addEventListener('load',aosinit)

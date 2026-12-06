@@ -13,6 +13,14 @@
     --nav:linear-gradient(to right,#939A9F,rgba(255, 255, 255, 0.852));
     --subheading: Montserrat;
 }
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("/images/backbody.png") center / cover no-repeat !important;
+    opacity: 0.3;
+    /* z-index: -1; */
+}
 .is-visible{
     opacity: 1 !important;
     animation: 1s body-animate !important;
@@ -28,12 +36,7 @@
 .active{
     color: #0d6efd !important;
 }
-.bg{
-    background-color: #E9EEE8;
-}
-.bg-top{
-    background-color: whitesmoke;
-}
+
 .subtitlebtn{
     background-color: #E9EEE8;
 }
@@ -70,17 +73,20 @@ button{
 }
 .btn-outline-white{
     background-color: white;
+    transition: .7s;
 }
+
 .btn-outline-white:hover{
     background-color: #0d6efd;
     color: white;
+    transform: translatey(-5px);
 }
 a.navbar-brand{
     font-family: var(--write);
 }
 
 .top-55{
-    top: 40vh;
+    top: 35vh;
 }
 
 .gradient{
@@ -102,7 +108,7 @@ html{
 
 
 .query-image{
-    background: url("/eproject/images/query.jpg") no-repeat center/cover;
+    background: url("/images/query.jpg") no-repeat center/cover;
 }
 .head-style{
     font-family: var(--text);
@@ -171,4 +177,32 @@ section#gallery img:hover{
 }
 footer a:hover{
     color: #0d6efd !important;
+}
+section{
+    animation: 1s dance;
+}
+@keyframes dance {
+    from{
+        transform: translatey(50px);
+    }
+    to{
+        transform: translatey(0);
+    }
+    
+}
+.floating{
+    animation: floating 2s infinite;
+}
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
 }
