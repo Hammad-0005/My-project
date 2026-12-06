@@ -107,7 +107,7 @@ const sections = document.querySelectorAll('section');
         duration:2200,
         once:false,
         offset:0,
-        disable: window.innerWidth < 768
+        delay:0
       })
     }
     window.addEventListener('load',aosinit)

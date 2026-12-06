@@ -88,6 +88,11 @@ a.navbar-brand{
 .top-55{
     top: 30vh;
 }
+@media (max-width: 900px) {
+    .top-55{
+        transform: translateY(-100px);
+    }
+}
 
 .gradient{
     background: var(--mix);
